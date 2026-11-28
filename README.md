@@ -10,8 +10,7 @@ I'm an **Operations Research master's student at The College of William & Mary**
 
 - 🌱 Currently: demand response procurement under participation uncertainty, and road-closure officer routing
 - 📄 Recent: *Assessing the Reliability of Demand Response Procurement under Participation Uncertainty* (WSC 2026)
-- 🧁 Off the clock: baking, cooking, crochet, drawing, dancing, travel, and karate (black belt)
-
+- 🧁 Off the clock: baking, cooking, crochet, drawing, dancing, travel, reading detective stories, and working out (running, yoga, I love moving)!
 <p>
   <a href="https://ngochafromdn.github.io">🏠 Website</a> ·
   <a href="https://linkedin.com/in/nguyen-ngocha">LinkedIn</a> ·
