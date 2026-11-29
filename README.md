@@ -27,7 +27,9 @@ I'm an **Operations Research master's student at The College of William & Mary**
 
 **Double-Auction Resource Allocation for UAV Edge Computing** · Phenikaa University, Dr. Luong Nguyen
 - Auction mechanisms for multi-agent resource allocation
-- Simulation and optimization models- 🧁✨ Off the clock: 🧁 🍳 🧶 🎨 💃 ✈️ 🕵️📚 💌📖 🤖🔌 🏃‍♀️ 🧘‍♀️ 💪!
+- Simulation and optimization models
+
+ ✨ Off the clock: 🧁 🍳 🧶 🎨 💃 ✈️ 🕵️📚 💌📖 🤖🔌 🏃‍♀️ 🧘‍♀️ 💪!
 <p>
   <a href="https://ngochafromdn.github.io">🏠 Website</a> ·
   <a href="https://linkedin.com/in/nguyen-ngocha">LinkedIn</a> ·
