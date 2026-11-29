@@ -19,7 +19,7 @@ I'm an **Operations Research master's student at The College of William & Mary**
 **Road-Closure Officer Routing** · W&M, Prof. Ayan Mukhopadhyay
 - Large-scale inspection routing and workforce assignment
 - Column generation and route-pool heuristics
-- 📄 2 manuscripts under review
+- 📄 2 manuscripts under review with some posters presentations
 
 **GNNs for Medical-Image Graph Matching** · U.S. Naval Academy, Dr. Duy Duong Tran
 - Graph matching with graph neural networks
