@@ -13,7 +13,7 @@ I'm an **Operations Research master's student at The College of William & Mary**
 **Demand Response under Participation Uncertainty** · W&M, Prof. Yutong Wu
 - Simulation models of how reliable demand-response procurement is when participation is uncertain
 - Extending to larger, real-world energy networks
-- 📄 Recent: *Assessing the Reliability of Demand Response Procurement under Participation Uncertainty* (WSC 2026)
+- 📄 Recent: *Assessing the Reliability of Demand Response Procurement under Participation Uncertainty* (accepted to WSC 2026)
 - 🎤 Invited talk: INFORMS Annual Meeting 2026
 
 **Road-Closure Officer Routing** · W&M, Prof. Ayan Mukhopadhyay
